@@ -109,6 +109,34 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    slug: "immofiles",
+    title: "ImmoFiles",
+    description:
+      "ImmoFiles is a private photo-sharing application for a closed group of approved members.",
+    hasDetails: false,
+    priority: 8,
+    links: [
+      {
+        label: "Repository",
+        href: "https://github.com/ImmoFiles/immofiles",
+      },
+    ],
+  },
+  {
+    slug: "streambase",
+    title: "StreamBase",
+    description:
+      "Streambase is a reusable, self-hosted, single-channel live-streaming platform for broadcasting one event to viewers in a browser.",
+    hasDetails: false,
+    priority: 9,
+    links: [
+      {
+        label: "Repository",
+        href: "https://github.com/henrymmey/streambase",
+      },
+    ],
+  },
 ];
 
 export function sortProjectsByPriority(projectList: Project[] = projects) {
