@@ -80,9 +80,7 @@ export default function SiteFooter() {
           </div>
           <div className="rounded-base border border-border/30 bg-background p-4">
             <h3 className="mb-3 text-sm font-heading">Appearance</h3>
-            <label className="mb-2 block text-xs font-heading">
-              Theme
-            </label>
+            <label className="mb-2 block text-xs font-heading">Theme</label>
             <div className="w-full max-w-48">
               <ThemeSwitcher />
             </div>
@@ -93,7 +91,7 @@ export default function SiteFooter() {
               {[
                 ["GitHub", "https://github.com/henrymmey"],
                 ["Codeberg", "https://codeberg.org/henrymmey"],
-                ["Modrinth", "https://modrinth.com/user/HenryMMey"],
+                ["Modrinth", "https://modrinth.com/user/Fg5L4UzB"],
               ].map(([label, href]) => (
                 <li key={label}>
                   <a

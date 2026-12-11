@@ -6,7 +6,7 @@ import ThemeSwitcher from "@/components/theme-switcher";
 const socials = [
   ["github", "GitHub", "https://github.com/henrymmey"],
   ["codeberg", "Codeberg", "https://codeberg.org/henrymmey"],
-  ["modrinth", "Modrinth", "https://modrinth.com/user/HenryMMey"],
+  ["modrinth", "Modrinth", "https://modrinth.com/user/Fg5L4UzB"],
 ];
 
 export default function SiteHeader() {
