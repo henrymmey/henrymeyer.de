@@ -43,7 +43,7 @@ export const projects: Project[] = [
     description:
       "Projekt Ansichtssache is a student project focused on digital accessibility. Our goal is to make the web more inclusive through simple, accessible and easy-to-use tools.",
     hasDetails: true,
-    role: "Developer, Maintainer",
+    role: "Co-Founder, Maintainer",
     priority: 3,
     links: [
       {

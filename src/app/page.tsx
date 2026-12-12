@@ -94,8 +94,8 @@ export default function Home() {
             <img
               loading="lazy"
               decoding="async"
-              src="https://skillicons.dev/icons?i=git,github,githubactions,cloudflare,docker,arduino,bash,powershell&perline=10"
-              alt="Git, GitHub, GitHub Actions, Cloudflare, Docker, Arduino, Bash, PowerShell"
+              src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,nodejs,cloudflare,docker,vscode,idea,nextjs,vercel,netlify,nginx,bash,powershell&perline=20"
+              alt="Git, GitHub, GitLab, GitHub Actions, Node.js, Cloudflare, Docker, VS Code, IntelliJ IDEA, Next.js, Vercel, Netlify, Nginx, Bash, PowerShell"
             />
           </div>
           <div>
