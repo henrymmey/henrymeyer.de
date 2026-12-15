@@ -124,17 +124,18 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "streambase",
-    title: "StreamBase",
+    slug: "countwords",
+    title: "CountWords",
     description:
-      "Streambase is a reusable, self-hosted, single-channel live-streaming platform for broadcasting one event to viewers in a browser.",
+      "CountWords is a fast, private, and minimalist word counter for analyzing text directly in your browser.",
     hasDetails: false,
     priority: 9,
     links: [
       {
         label: "Repository",
-        href: "https://github.com/henrymmey/streambase",
+        href: "https://github.com/henrymmey/countwords",
       },
+      { label: "Website", href: "https://countwords.henrymeyer.de/" },
     ],
   },
 ];
